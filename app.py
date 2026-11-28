@@ -104,7 +104,7 @@ YTDLP_FORMAT_SELECTOR = (
     "bestvideo[height>=1440]+bestaudio/"
     "bestvideo[height>=1080]+bestaudio/"
     "bestvideo[height>=720]+bestaudio/"
-    "95/"
+    "bestvideo+bestaudio"
     "best"
 )
 METADATA_FETCH_TIMEOUT_SECONDS = 120
